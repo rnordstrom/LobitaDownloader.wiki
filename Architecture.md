@@ -7,4 +7,5 @@
 > 1. Downloads are performed over a REST API
 > 2. Persistence is based on a regular file and directory structure
 > 3. Configuration is performed through one or more XML documents
-* The program runs on a batch job at a specified frequency
+* The program runs on Windows Scheduler every hour
+* To prevent excessive memory and network usage, the program downloads no more than 20 images at one time
