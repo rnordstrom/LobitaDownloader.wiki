@@ -9,3 +9,4 @@
 > 3. Configuration is performed through one or more XML documents
 * The program runs on Windows Scheduler every hour
 * To prevent excessive memory and network usage, the program downloads no more than 20 images at one time
+* Exceptions and other relevant events are documented in a daily log file. Log history stretches back 30 days.
