@@ -10,3 +10,5 @@ Below is a list of planned features for LobitaDownloader.
 
 ## Anime Opening & Ending Downloads
 LobitaDownloader should be able to download anime opening and ending videos and store them in an appropriate format.
+
+_Implemented on 2020-09-22._
